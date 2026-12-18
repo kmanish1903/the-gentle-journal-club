@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Daylight Journal",
+  "short_name": "Daylight",
+  "description": "A gentle place to check in, set intentions, and keep life's small moments.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f0e7",
+  "theme_color": "#f5f0e7",
+  "icons": [
+    {
+      "src": "/daylight-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
